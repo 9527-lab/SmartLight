@@ -1,0 +1,21 @@
+# Swift
+.build/
+DerivedData/
+*.xcodeproj
+*.xcworkspace
+Packages/
+Package.resolved
+
+# Python
+__pycache__/
+*.pyc
+LightBridge/build/
+LightBridge/*.spec
+LightBridge/smartlight-bridge
+
+# Icon intermediates
+SmartLight.iconset/
+
+# macOS
+.DS_Store
+*.app
